@@ -62,6 +62,10 @@ export const nav = [
   { label: "Work", href: "/#work" },
   { label: "About", href: "/#about" },
   { label: "Work with me", href: "/#hire" },
+  // Opens in a new tab (see Nav.astro): a PDF viewer has none of the site's
+  // chrome, so navigating the current tab into it is a dead end.
+  // The PDF is the current CV without the phone number.
+  { label: "Résumé", href: "/Hani_Yacoub_CV.pdf", external: true },
 ] as const;
 
 /* Freelance offers. Each one points at the case that proves it, so a client
