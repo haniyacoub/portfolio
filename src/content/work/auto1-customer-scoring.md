@@ -7,12 +7,12 @@ track: "Measurement"
 company: "AUTO1 Group"
 featured: false
 draft: false
-order: 4
+order: 9
 summary: "Before the fraud work, the same ranking problem: a large business customer base, finite calling capacity, one score deciding the week."
 context: "AUTO1's commercial team worked a large base of business customers with finite outreach capacity. With no ranking over it, effort spread evenly across customers who were not evenly valuable. The most valuable accounts got the same share of the week as the least."
 contribution: "I built the value score that identified the high-value business customers worth proactive attention. I turned it into a ranked outreach queue the commercial team worked from the top down. That sent finite calling capacity to the accounts carrying the most value. I kept it separate from the churn-risk score, because who is worth keeping and who is leaving are different questions."
 outcome: "Outreach ran off a queue instead of spreading evenly, so the rank decided the week rather than whoever happened to call in."
-impact: "Replaced flat outreach across a large business customer base with a <strong>ranked call queue</strong>. Finite calling capacity went to the accounts carrying the most value."
+impact: "Replaced flat outreach across a large business customer base with a <strong>ranked call queue</strong>. Finite calling capacity went to the accounts carrying the most value. One of the scores raised the share of customers who became active by <strong>15%</strong>. I also built a customer management tool in Tableau that <strong>more than 300 employees</strong> adopted."
 counterfactual: "Calling capacity keeps being spent evenly across a base that was never evenly valuable, and <strong>the largest accounts get the same week as the smallest</strong>."
 indexMetric: 0
 metrics:

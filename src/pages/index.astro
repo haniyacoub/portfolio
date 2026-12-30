@@ -22,26 +22,26 @@ const companies = [...new Set(works.map((w) => w.data.company).filter(Boolean))]
    leave a dead link here. */
 const intro = [
   {
-    lead: "I start with the false positives.",
-    body: "A missed fraudster costs money. A wrongly closed customer costs money and trust, and turns up weeks later as a support ticket nobody connects to the rule that caused it. So the carve-outs get built before the bulk action does.",
-    slug: "precision-carveouts",
-    proof: "See how the carve-outs work",
+    lead: "I start with what the model missed.",
+    body: "At AWS I own the results of the model that detects account takeovers. Scientists build it; I investigate the accounts it missed or caught too late, find the cause, and tell the scientists what to fix.",
+    slug: "ato-model-gaps",
+    proof: "See the model work",
   },
   {
-    lead: "Then I build whatever the answer depends on.",
-    body: "Usually that is infrastructure nobody asked for. Two company databases sat behind two different logins with a slow sign-in on every query, so I put them behind one interface and made queries about ten times faster. Every other project I have shipped runs on it.",
-    slug: "fraud-data-platform",
-    proof: "See the platform",
+    lead: "No rule goes live on faith.",
+    body: "Each rule I write and propose is tested on past cases, run silently beside the live system to prove it holds, and only then switched on and monitored. More than 20 that I wrote and proposed are live, with very few false alarms.",
+    slug: "ato-model-gaps",
+    proof: "See how rules are tested",
   },
   {
-    lead: "I do not trust a number until something has tried to break it.",
-    body: "Headline figures get attacked before they reach anyone. On its founding case it caught a silently truncated query and moved the headline by 69 percent. Catching that in draft beats being wrong in a room full of stakeholders.",
-    slug: "multi-agent-investigation",
-    proof: "See the verification loop",
+    lead: "Then I build the tools the work runs on.",
+    body: "AI agents now gather the evidence on an account, weigh the warning signs and draft the case report. An investigation that took about a week takes about a day.",
+    slug: "ai-investigation-agents",
+    proof: "See the agents",
   },
   {
     lead: "And the same instinct works outside fraud.",
-    body: "Before AWS I scored which customers were worth calling at an automotive marketplace, cut a Zalando pipeline from 34 minutes to a few, and put a euro figure on refund abuse across six markets. Same job underneath, different domain on top.",
+    body: "Before AWS I built customer scoring at AUTO1 that raised the share of customers who became active by 15%, and at Zalando I put a euro figure on the refund fraud that still gets through. Same job underneath, different domain on top.",
     slug: "auto1-customer-scoring",
     proof: "See the scoring work",
   },
@@ -71,10 +71,10 @@ const introItems = intro.map((i) => ({
              built and lets the work carry it. Each line is a real thing that
              shipped, so the opening screen is evidence rather than a claim. -->
         <h1 class="hero__statement reveal-lines">
-          <span class="reveal-line"><span>I built the platform,</span></span>
-          <span class="reveal-line"><span>the dashboards, the models</span></span>
-          <span class="reveal-line"><span>and the forecasts that</span></span>
-          <span class="reveal-line"><span><em>fraud decisions</em> run on.</span></span>
+          <span class="reveal-line"><span>I find what the</span></span>
+          <span class="reveal-line"><span><em>fraud model</em> misses,</span></span>
+          <span class="reveal-line"><span>write the rules that close the gap,</span></span>
+          <span class="reveal-line"><span>and build the tools the work runs on.</span></span>
         </h1>
 
         <div class="hero__viz">
@@ -87,7 +87,7 @@ const introItems = intro.map((i) => ({
         <!-- Names the employer, the domain and the breadth. Short sentences,
              common words, so a reader outside fraud follows every one. -->
         <p class="hero__lede" data-reveal>
-          Six years across energy, automotive, fashion and cloud. Now at
+          Five years in data analytics at AUTO1, Zalando and AWS. Now at
           <strong>AWS</strong>, on fraud prevention, where a wrong call costs
           money in both directions. Miss the abuse and it is expensive. Shut
           down a real customer and it is worse. So I measure both sides before
@@ -130,7 +130,7 @@ const introItems = intro.map((i) => ({
       <header class="me__head" data-reveal>
         <span class="label">Who is doing this</span>
         <h2 id="me-h" class="me__title">
-          I am Hani. Based in Berlin, six years in data.
+          I am Hani. Based in Berlin, five years in data.
         </h2>
         <p class="me__sub">
           The short version is four habits and the projects that came out of
@@ -190,7 +190,7 @@ const introItems = intro.map((i) => ({
       <header class="prod__head" data-reveal>
         <span class="label">Built on my own time</span>
         <h2 id="prod-h" class="prod__title">
-          Two products you can go and use right now.
+          Four products you can go and use right now.
         </h2>
       </header>
       <ul class="prod__list" role="list">
@@ -215,7 +215,7 @@ const introItems = intro.map((i) => ({
         <div>
           <span class="label">Selected work</span>
           <h2 id="feat-h" class="feat__title">
-            Eighteen cases. Each one starts with a number and ends with a
+            {works.length} cases. Each one starts with a number and ends with a
             decision.
           </h2>
         </div>

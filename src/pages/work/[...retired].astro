@@ -18,27 +18,28 @@ export async function getStaticPaths() {
      its own module scope, so a const in the component script above is not
      visible here. */
   const RETIRED: Record<string, string> = {
+    // 2026-12-30: AWS cases cut back to what the CV states
+    "precision-carveouts": "ato-model-gaps",
+    "detection-signals-priced": "ato-model-gaps",
+    "fraud-relations-graph": "ato-model-gaps",
+    "auto-shutdown-job": "esc-fraud-dashboard",
+    "multi-agent-investigation": "ai-investigation-agents",
+    "fraud-data-platform": "esc-fraud-dashboard",
+    "fraud-metrics-business-reviews": "remaining-fraud-damage",
+    "parcel-missing-root-cause": "returned-parcel-network",
+    "risk-decision-data-model": "remaining-fraud-damage",
     // precision: the individual reversals became the evidence for the control
-    "false-positive-reversals": "precision-carveouts",
+    "false-positive-reversals": "ato-model-gaps",
     // forecasting: the Monte-Carlo queue forecast + the survival engine
     "review-volume-forecast": "forecasting-under-uncertainty",
     "survival-forecasting": "forecasting-under-uncertainty",
     // Zalando measurement: leakage sizing + honest control evaluation
     "secure-delivery-holdout": "remaining-fraud-damage",
     // agent methodology: the adversarial pass is the gate the agents run through
-    "adversarial-pass": "multi-agent-investigation",
+    "adversarial-pass": "ai-investigation-agents",
     // detection signals, both priced on the false-positive side
-    "fingerprint-ensemble": "detection-signals-priced",
-    "domain-age-rule": "detection-signals-priced",
-    // escalations whose premise did not survive investigation
-    "credential-leak-inversion": "escalations-inverted",
-    "vendor-escalation-ring": "escalations-inverted",
-    // tools that refuse to degrade quietly
-    "compromise-explorer-audit": "tools-that-hold",
-    "model-monitoring-pipeline": "tools-that-hold",
-    // compute abuse, traced past the symptom
-    "sagemaker-regex-gap": "compute-abuse-root-cause",
-    "kiro-seat-farm": "compute-abuse-root-cause",
+    "fingerprint-ensemble": "ato-model-gaps",
+    "domain-age-rule": "ato-model-gaps",
   };
 
   // Only emit a redirect when the destination actually exists and the source is

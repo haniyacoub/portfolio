@@ -84,7 +84,7 @@ const metric = z.discriminatedUnion("chart", [
   z.object({
     chart: z.literal("signal-matrix"),
     label: z.string(),
-    signals: z.array(z.string()), // signal names, e.g. ["Device fingerprint", ...]
+    signals: z.array(z.string()), // signal names, e.g. ["Signal A", ...]
     // How many of the signals the matrix marks as "shared/active".
     activeCount: z.number().optional(),
     // Optional caption restating the point in words.

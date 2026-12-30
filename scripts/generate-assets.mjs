@@ -21,13 +21,13 @@ const og = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" vi
   <rect width="1200" height="630" fill="url(#glow)"/>
   <rect x="0" y="0" width="1200" height="8" fill="${ACCENT}"/>
   <line x1="80" y1="96" x2="1120" y2="96" stroke="#2a2421" stroke-width="1"/>
-  <text x="80" y="84" font-family="'Courier New', monospace" font-size="20" letter-spacing="3" fill="#8a7e6e">DATA &amp; RISK ANALYST — BERLIN</text>
+  <text x="80" y="84" font-family="'Courier New', monospace" font-size="20" letter-spacing="3" fill="#8a7e6e">FRAUD PREVENTION ANALYST — BERLIN</text>
 
-  <text font-family="Georgia, 'Times New Roman', serif" font-size="82" fill="#ece4d7">
-    <tspan x="78" y="252">I make expensive</tspan>
-    <tspan x="78" y="342">decisions <tspan font-style="italic" fill="${ACCENT}">measurable</tspan>.</tspan>
-    <tspan x="78" y="432">Most of them are</tspan>
-    <tspan x="78" y="522">about fraud.</tspan>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#ece4d7">
+    <tspan x="78" y="250">I find what the <tspan font-style="italic" fill="${ACCENT}">fraud model</tspan></tspan>
+    <tspan x="78" y="336">misses, write the rules that</tspan>
+    <tspan x="78" y="422">close the gap, and build the</tspan>
+    <tspan x="78" y="508">tools the work runs on.</tspan>
   </text>
 
   <line x1="80" y1="562" x2="1120" y2="562" stroke="#2a2421" stroke-width="1"/>

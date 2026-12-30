@@ -6,10 +6,10 @@ theme: "Fraud measurement · counterfactual"
 track: "Measurement"
 company: "Zalando"
 featured: true
-order: 16
+order: 6
 summary: "Remaining Fraud Damage sizes the logistics refund leakage that slips past every control, in euros, per segment, per market. Holdout and counterfactual framing then stops the controls taking credit for reducing it."
 context: "Everyone tracks the fraud they catch. The damage that matters for the business is the part that slips past every control: manual refund leakage on missing-delivery, item-not-received, and parcel-missing claims, invisible precisely because nothing flagged it. The mirror-image error sits on the other side of the same ledger. Risk controls like Secure Delivery and refund-denial steering are applied exactly where abuse is most expected, so a naive treated-vs-untreated read lets selection bias do the talking and credits the control for a difference that was already there."
-contribution: "I built the Remaining Fraud Damage measure. Trusted high-value customers (A/VIP) set the honest baseline refund and damage rate, and every other segment's excess over that benchmark, applied to its GMV, is the leakage estimate. Remaining Fraud Damage = return damage + delivery damage as a share of GMV, computed across the top six markets on manual-refund and Salesforce case data in PySpark on Databricks. A leakage figure is only worth the evaluation of the controls aimed at it, so I treated that evaluation as causal work rather than reporting. Holdout and counterfactual framing separated prevented damage from remaining damage. I stated plainly where a biased intervention group would inflate the result. I also owned the fraud KPIs for weekly and monthly business reviews. I read suspicious, detected, and steer rates against base-rate effects and soft exclusions, so a shift in population mix never got mistaken for a shift in fraud."
+contribution: "I built the Remaining Fraud Damage measure. Trusted high-value customers set the honest baseline refund and damage rate, and every other segment's excess over that benchmark, applied to its GMV, is the leakage estimate. Remaining Fraud Damage = return damage + delivery damage as a share of GMV, computed across the top six markets on manual-refund and customer-service case data in PySpark on Databricks. A leakage figure is only worth the evaluation of the controls aimed at it, so I treated that evaluation as causal work rather than reporting. Holdout and counterfactual framing separated prevented damage from remaining damage. I stated plainly where a biased intervention group would inflate the result. I also owned the fraud KPIs for weekly and monthly business reviews. I read suspicious, detected, and steer rates against base-rate effects and soft exclusions, so a shift in population mix never got mistaken for a shift in fraud."
 outcome: "'Fraud we can't see' became a number Risk could argue about, own, and set targets against, and Secure Delivery and refund-denial thresholds got debated against prevented damage the control had actually caused."
 impact: "Produced the <strong>first euro-denominated estimate</strong> of logistics refund leakage surviving existing controls, by customer segment and across <strong>six markets</strong>, refreshed weekly and monthly for business reviews, and replaced flattering before/after reads with <strong>holdout / counterfactual evaluation</strong> so prevented damage was separated from remaining damage."
 counterfactual: "The leakage stays invisible: no euro figure to budget against, no segment or market to target, and no way to tell whether refund damage is getting better or worse. Meanwhile the controls get credited for differences that existed before they ran, and threshold decisions get made on a number that was never real."
@@ -20,10 +20,10 @@ metrics:
     points: [3.2, 5.1, 6.4, 8.0]
     baseline: [3.2, 3.2, 3.2, 3.2]
     seriesLabel: "segment rate"
-    baselineLabel: "A/VIP benchmark"
-    xLabel: "trusted A/VIP floor  →  higher-risk value segments"
+    baselineLabel: "Trusted-customer benchmark"
+    xLabel: "trusted-customer floor  →  higher-risk value segments"
     yLabel: "refund/damage rate (illustrative)"
-    caption: "Each segment's excess over the trusted A/VIP benchmark, applied to its GMV, is the leakage estimate. Shape is illustrative. Live values come from the model."
+    caption: "Each segment's excess over the trusted-customer benchmark, applied to its GMV, is the leakage estimate. Shape is illustrative. Live values come from the model."
     context: "Remaining Fraud Damage = Return Damage + Delivery Damage, as a share of GMV, tracked across DE · NL · BE · FR · IT · CH weekly and monthly."
   - chart: "before-after"
     label: "Estimated effect of the control"
