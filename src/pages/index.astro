@@ -5,7 +5,7 @@ import WorkItem from "../components/work/WorkItem.astro";
 import ThresholdDial from "../components/interactive/ThresholdDial.astro";
 import SignalField from "../components/interactive/SignalField.astro";
 import Timeline from "../components/charts/Timeline.astro";
-import { site, products, services } from "../data/site";
+import { site, products } from "../data/site";
 import { facts, career, education, stack } from "../data/profile";
 import { parseFigure } from "../utils/num";
 
@@ -247,39 +247,6 @@ const introItems = intro.map((i) => ({
       <p class="feat__empty mono" data-empty hidden>No cases in this view.</p>
     </div>
   </section>
-
-  <!-- ========================= WORK WITH ME ========================== -->
-  <section class="prod section" id="hire" aria-labelledby="hire-h">
-    <div class="wrap">
-      <header class="prod__head" data-reveal>
-        <span class="label">Work with me</span>
-        <h2 id="hire-h" class="prod__title">
-          Open to freelance projects. Four things I can do for you.
-        </h2>
-      </header>
-      <ul class="prod__list" role="list">
-        {
-          services.map((s, i) => (
-            <li class="prod__item" data-reveal data-reveal-delay={i * 80}>
-              <span class="prod__name">{s.name}</span>
-              <p class="prod__note">{s.note}</p>
-              {
-                liveSlugs.has(s.slug) && (
-                  <a class="mono prod__url hire__proof" href={`/work/${s.slug}`}>
-                    {s.proof} <span aria-hidden="true">→</span>
-                  </a>
-                )
-              }
-            </li>
-          ))
-        }
-      </ul>
-      <p class="hire__cta" data-reveal>
-        Tell me the problem in a few lines.
-        <a href={`mailto:${site.email}?subject=Freelance%20project`}>{site.email}</a>
-      </p>
-    </div>
-  </section>
 </BaseLayout>
 
 <script>
@@ -514,9 +481,6 @@ const introItems = intro.map((i) => ({
     font-weight: 520; letter-spacing: -0.02em;
   }
   .prod__url { font-size: var(--step--2); color: var(--accent); }
-  .hire__proof { display: inline-block; margin-top: var(--space-4); }
-  .hire__cta { margin-top: var(--space-7); font-size: var(--step-1); }
-  .hire__cta a { color: var(--accent); border-bottom: var(--hair) solid currentColor; margin-left: 0.4em; }
   .prod__note {
     font-size: var(--step-0); color: var(--ink-soft);
     line-height: var(--leading-body); max-width: 40ch;

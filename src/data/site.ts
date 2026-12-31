@@ -61,39 +61,8 @@ export const products = [
 export const nav = [
   { label: "Work", href: "/#work" },
   { label: "About", href: "/#about" },
-  { label: "Work with me", href: "/#hire" },
   // Opens in a new tab (see Nav.astro): a PDF viewer has none of the site's
   // chrome, so navigating the current tab into it is a dead end.
   // The PDF is the current CV without the phone number.
   { label: "Résumé", href: "/Hani_Yacoub_CV.pdf", external: true },
-] as const;
-
-/* Freelance offers. Each one points at the case that proves it, so a client
-   reads a claim and its evidence in the same place. No rates and no client
-   names: nothing here that the work below does not show. */
-export const services = [
-  {
-    name: "Fraud and abuse analysis",
-    note: "I find where fraud or refund abuse gets through, put a figure on it, and design the rule or policy that stops it without hurting good customers.",
-    slug: "refund-abuse-policy",
-    proof: "150,000 groups narrowed to 35,000 suspects, 95% confirmed",
-  },
-  {
-    name: "Dashboards and data pipelines",
-    note: "One set of numbers everyone trusts: the dashboard, the data behind it, and pipelines that run in minutes.",
-    slug: "esc-fraud-dashboard",
-    proof: "The first fraud and revenue dashboard for a new AWS region",
-  },
-  {
-    name: "AI agents and internal tools",
-    note: "Agents that do the first pass of repetitive analysis, and small tools a team uses every day.",
-    slug: "ai-investigation-agents",
-    proof: "An investigation cut from about a week to about a day",
-  },
-  {
-    name: "Customer scoring",
-    note: "A score that tells a sales or retention team who to contact first.",
-    slug: "auto1-customer-scoring",
-    proof: "15% more customers became active",
-  },
 ] as const;
